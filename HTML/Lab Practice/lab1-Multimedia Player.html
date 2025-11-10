@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimedia Player</title>
+</head>
+<body>
+    <style>
+        div{
+            height: 250px;
+            display: flex;
+        }
+        .galleryimg{
+            /* margin:2px; */
+            margin-right: 10px;
+        }
+    </style>
+
+    <h3>Welcome to the HTML5 Multimedia Player</h3>
+    <nav>
+    <ul>
+        <li><a href="#audiop">Audio Player</a></li>
+        <li><a href="#videop">Video Player</a></li>
+        <li><a href="#imagegallery">Image Gallery</a></li>
+    </ul>
+    </nav>
+
+    <section id="audiop">
+        <h4>Audio Player</h4>
+        <audio src="../audio/sample-0.mp3" controls muted></audio>
+    </section>
+
+    <h4 id="videop">Video Player</h4>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/XFu4VNBUtlc?si=4m3vkLI4TvaF2EV0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><br>
+
+    <h4 id="imagegallery">Image Gallery</h4>
+    <div>
+        <img class="galleryimg" src="../images/rainbow.jpg" alt="">
+        <img class="galleryimg" src="../images/sunset.jpg" alt="">
+        <img class="galleryimg" src="../images/flower.jpg" alt="">
+    </div>
+
+    <h2>Multimedia Content Table</h2>
+    <table border="1" cellspacing="0" cellpadding="10" nowrap>
+          <caption>Multimedia Player Features</caption>
+          <thead>
+              <tr>
+                  <th>Type</th>
+                  <th>File</th>
+                  <th>Format</th>
+              </tr>
+          </thead>
+          <tbody>
+              <tr>
+                  <td>Audio</td>
+                  <td>audio.mp3</td>
+                  <td>MP3</td>
+              </tr>
+              <tr>
+                  <td>Video</td>
+                  <td>video.mp4</td>
+                  <td>MP4</td>
+              </tr>
+              <tr>
+                  <td>Image</td>
+                  <td>image1.jpg, image2.jpg</td>
+                  <td>JPEG</td>
+              </tr>
+          </tbody>
+          <tfoot>
+              <tr bgcolor="#f5f4f2">
+                  <td colspan="4">End of Maultimedia List</td>
+              </tr>
+          </tfoot>
+
+    </table><br>
+
+    <footer>&copy; 2025 HTML5 Multimedia Player</footer>
+    
+</body>
+</html>
