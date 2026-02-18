@@ -44,6 +44,7 @@ export default function Category() {
 
     useEffect(() => {
         apiCall()
+        window.scrollTo(0,0)
     }, [])
 
 

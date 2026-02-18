@@ -37,6 +37,7 @@ export default function Wishlist() {
       AOS.init({
         once: true,
       });
+      window.scrollTo(0,0)
     }, []);
   return (
     <div className="container my-5">

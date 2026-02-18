@@ -96,6 +96,7 @@ export default function Product() {
     AOS.init({
       once: true,
     });
+    window.scrollTo(0,0)
   }, []);
 
   if (!product) return <h3 className="text-center mt-5">Product not found</h3>;

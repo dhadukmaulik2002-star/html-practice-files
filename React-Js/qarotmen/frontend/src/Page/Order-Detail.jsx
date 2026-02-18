@@ -8,6 +8,7 @@ const Order_Detail = () => {
 
   useEffect(() => {
     fetchOrders();
+    window.scrollTo(0,0)
   }, []);
   
 

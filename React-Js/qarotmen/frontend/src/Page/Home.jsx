@@ -17,6 +17,7 @@ export default function Home() {
   const navigate = useNavigate()
   useEffect(() => {
     apiCall()
+    window.scrollTo(0,0)
   }, [])
 
   useEffect(() => {
